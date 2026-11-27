@@ -80,16 +80,35 @@
 // Important: Totes tres notes seran valors numèrics, i podem suposar que sempre tindrem 
 // els tres valors i seran més grans o iguals que 0. 
 
-function notafinal(notaAC, notaPract, notaExamen) {
-    let notaFinal;
-    if (notaAC >= 5) {
-        notaFinal = 0.2 * notaAC + 0.4 * notaPract + 0.4 * notaExamen;
-    } else {
-        notaFinal = 0.4 * notaPract + 0.6 * notaExamen;
-    }
+// function notafinal(notaAC, notaPract, notaExamen) {
+//     let notaFinal;
+//     if (notaAC >= 5) {
+//         notaFinal = 0.2 * notaAC + 0.4 * notaPract + 0.4 * notaExamen;
+//     } else {
+//         notaFinal = 0.4 * notaPract + 0.6 * notaExamen;
+//     }
 
-    let notaLletra; 
+//     let notaLletra;
+//     if (notaFinal === 10) {
+//         notaLletra = "H";
+//     } else if (notaFinal >= 8) {
+//         notaLletra = "A";
+//     } else if (notaFinal >= 6.5) {
+//         notaLletra = "B";
+//     } else if (notaFinal >= 5) {
+//         notaLletra = "C";
+//     } else {
+//         notaLletra = "D";
+//     }
 
+//     return `${notaFinal} ${notaLletra}`;
+// }
+
+// let notaAC = Number(prompt("Introdueix la nota d'avaluació continuada:"));
+// let notaPract = Number(prompt("Introdueix la nota de pràctiques:"));
+// let notaExamen = Number(prompt("Introdueix la nota d'examen:"));
+
+// console.log(notafinal(notaAC, notaPract, notaExamen));
 
 // Exercici 3.5
 // Hem organitzat un concurs a Twitter que consisteix en fer relats curs (màxim 280 
@@ -109,6 +128,27 @@ function notafinal(notaAC, notaPract, notaExamen) {
 // propietat length del Strings de JavaScript (consulteu https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/Str 
 // ing/length per saber com fer-la servir) 
 
+// function comptarParaulesDe5(frase) {
+//   let comptador5 = 0;
+//   let longitudParaulaActual = 0;
+
+//   for (let i = 0; i < frase.length; i++) {
+//     let caracter = frase[i];
+
+//     if (caracter === " " || caracter === "," || caracter === ".") {
+//       if (longitudParaulaActual === 5) {
+//         comptador5++;
+//       }
+//       longitudParaulaActual = 0;
+//     } else {
+//       longitudParaulaActual++;
+//     }
+//   }
+
+//   return comptador5;
+// }
+
+
 // Exercici 3.6
 // A partir de l’experiència del concurs anterior hem decidir fer un concurs semblant cada
 //  setmana. Però cada setmana volem comptar paraules amb diferents números de lletres.
@@ -116,8 +156,51 @@ function notafinal(notaAC, notaPract, notaExamen) {
 //  Què cal modificar a la funció per a que puguem fer servir la mateixa funció totes les 
 // setmanes? 
 
+// function comptarParaulesPerLongitud(frase, longitudObjectiu) {
+//   let comptador = 0;
+//   let longitudParaulaActual = 0;
+
+//   for (let i = 0; i < frase.length; i++) {
+//     const caracter = frase[i];
+
+//     if (caracter === " " || caracter === "," || caracter === ".") {
+//       if (longitudParaulaActual === longitudObjectiu) {
+//         comptador++;
+//       }
+//       longitudParaulaActual = 0;
+//     } else {
+//       longitudParaulaActual++;
+//     }
+//   }
+
+//   return comptador;
+// }
+
+
 // Exercici 3.7 
 // Un conegut que ha vist els nostres concursos ens ha preguntat com ho fem per comptar 
 // les paraules d’un determinat número de lletres. Un cop l’hem explicat ens ha demanat si 
 // li podíem fer una funció que, donada una frase, ens retorni a una taula quantes paraules
-//  hi ha amb 1, 2, 3, 4, 5, 6 o 7 lletres.
+// hi ha amb 1, 2, 3, 4, 5, 6 o 7 lletres.
+
+// function comptarParaulesFinsA7(frase) {
+
+//   let recompte = [0, 0, 0, 0, 0, 0, 0];
+//   let longitudParaulaActual = 0;
+
+//   for (let i = 0; i < frase.length; i++) {
+//     const caracter = frase[i];
+
+//     if (caracter === " " || caracter === "," || caracter === ".") {
+//       if (longitudParaulaActual >= 1 && longitudParaulaActual <= 7) {
+//         recompte[longitudParaulaActual - 1]++;
+//       }
+//       longitudParaulaActual = 0;
+//     } else {
+//       longitudParaulaActual++;
+//     }
+//   }
+
+//   return recompte;
+// }
+
