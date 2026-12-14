@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulari </title>
+</head>
+<body>
+  <form name="formulari">
+    <label for="nom">Nom:</label>
+    <input 
+      type="text" 
+      id="nom" 
+      name="nom" 
+      value="Escriu el teu nom" 
+      style="color: lightgray;" 
+      onclick="netejarNom()"
+      onblur="mostrarConsola()"
+    >
+    <br><br>
+
+    <span>Afegir comentaris?</span><br>
+    <input
+      type="checkbox"
+      id="afegirComentaris"
+      name="afegirComentaris"
+      onclick="activarComentaris()"
+    >
+    <label for="afegirComentaris">Sí</label>
+    <br><br>
+
+    <label for="comentaris">Comentaris:</label><br>
+    <textarea id="comentaris" name="comentaris" rows="5" cols="80" disabled>Escriu aquí</textarea>
+    <br><br>
+
+    <button
+      type="button"
+      id="enviar"
+      name="enviar"
+      onclick="enviarFormulari()"
+    >Enviar</button>
+  </form>
+
+
+  <script src="../JS/Exercicis-formularis.js"></script>
+</body>
+</html>
